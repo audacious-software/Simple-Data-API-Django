@@ -26,7 +26,6 @@ INSTALLED_APPS = (
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'django.contrib.gis',
     'simple_data_api'
 )
 
@@ -63,7 +62,7 @@ WSGI_APPLICATION = 'pdk.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE':   'django.contrib.gis.db.backends.postgis',
+        'ENGINE':   'django.db.backends.postgresql',
         'NAME':     'circle_test',
         'USER':     'root',
         'PASSWORD': '', # nosec
